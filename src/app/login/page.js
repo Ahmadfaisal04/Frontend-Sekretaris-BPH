@@ -15,9 +15,7 @@ import {
   Avatar,
   CardContent,
 } from "@mui/material";
-import {
-  AccountCircle,
-} from "@mui/icons-material";
+import Image from "next/image";
 
 export default function LoginPage() {
   const [email, setEmail] = useState("");
@@ -93,17 +91,22 @@ export default function LoginPage() {
           }}
         >
           <CardContent sx={{ p: 4 }}>
-            <Box textAlign="center" mb={3}>
-              <Avatar
+            <Box textAlign="center" mb={3}>              <Avatar
                 sx={{
                   width: 80,
                   height: 80,
-                  bgcolor: "#667eea",
+                  bgcolor: "transparent",
                   margin: "0 auto 16px",
                   fontSize: "2rem",
                 }}
               >
-                <AccountCircle fontSize="inherit" />
+                <Image
+                  src="/logo.png"
+                  alt="BPH Sekretaris Logo"
+                  width={60}
+                  height={60}
+                  style={{ objectFit: "contain" }}
+                />
               </Avatar>
               <Typography
                 variant="h4"
